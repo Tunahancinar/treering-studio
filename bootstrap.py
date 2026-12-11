@@ -1,5 +1,5 @@
 import json,numpy as np
-exec(open('cv2.py').read().split("photos=sorted")[0])
+exec(open('cross_validation.py').read().split("photos=sorted")[0])
 SC=json.load(open('scores.json'));cores=list(D)
 x_of={k:np.arange(F[k].shape[0])*STEP for k in cores}
 def percore(getpred,cs):
